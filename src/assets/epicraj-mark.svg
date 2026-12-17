@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="epicraj-gradient" x1="5" y1="5" x2="59" y2="59" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#epicraj-gradient)"/>
+  <path d="M20 17h27v8H29v5h15v8H29v5h19v8H20V17Z" fill="#F8FAFC"/>
+  <path d="m43 17 7 8v26h-8V25l-7-8h8Z" fill="#BFDBFE" fill-opacity=".72"/>
+</svg>
